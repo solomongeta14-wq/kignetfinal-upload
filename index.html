@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kignet | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">KIGNET<span>.</span></a>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pictures.html">Pictures</a></li>
+                <li><a href="stationery.html">Stationery</a></li>
+                <li><a href="cafe.html">Cafe</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="payment.html">Payment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1 data-aos="fade-down">Welcome to Kignet</h1>
+            <p data-aos="fade-up" data-aos-delay="200">Your one-stop destination for artistic photography, premium stationery, and the finest coffee and tea experience.</p>
+            <div class="hero-btns" data-aos="zoom-in" data-aos-delay="400">
+                <a href="pictures.html" class="btn">Explore Gallery</a>
+                <a href="contact.html" class="btn" style="background: transparent; border: 2px solid var(--white); margin-left: 10px;">Contact Us</a>
+            </div>
+        </section>
+
+        <section id="explore">
+            <h2 class="section-title" data-aos="fade-up">Our Services</h2>
+            <div class="featured">
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&q=80&w=1000" alt="Kignet Pictures">
+                    <div class="card-content">
+                        <h3>Kignet Pictures</h3>
+                        <p>Professional photography services and artistic prints.</p>
+                        <a href="pictures.html" class="btn">View Gallery</a>
+                    </div>
+                </div>
+
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1586075010633-2470acfd8e82?auto=format&fit=crop&q=80&w=1000" alt="Kignet Stationery">
+                    <div class="card-content">
+                        <h3>Kignet Stationery</h3>
+                        <p>Premium notebooks, pens, and desk accessories.</p>
+                        <a href="stationery.html" class="btn">Shop Collection</a>
+                    </div>
+                </div>
+
+                <div class="card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1447933630913-221b4a60bc61?auto=format&fit=crop&q=80&w=1000" alt="Kignet Cafe">
+                    <div class="card-content">
+                        <h3>Kignet Cafe</h3>
+                        <p>Enjoy our special coffee and traditional beverages.</p>
+                        <a href="cafe.html" class="btn">Visit Cafe</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kignet. All rights reserved. | Wolaita Tebela, Ethiopia</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true, offset: 100 });
+    </script>
+</body>
+</html>
